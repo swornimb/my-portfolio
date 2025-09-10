@@ -7,8 +7,8 @@ function Navbar() {
   const { myTheme, toggleTheme } = useTheme();
   const { activeNav, activateNav } = useNav();
   return (
-    <div>
-      <div className="flex justify-center lg:justify-end">
+    <div className="hidden lg:block">
+      <div className="flex justify-end">
         <Button
           className={`bg-(--main-section-bg) ${
             activeNav == "about" ? "text-(--primary-blue)" : "text-(--primary)"
