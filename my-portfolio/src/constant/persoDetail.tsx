@@ -9,7 +9,7 @@ export interface personalDataType {
 
 export const personalData: personalDataType[] = [
   {
-    value: "swornim424@gmail.com",
+    value: "swornim411@gmail.com",
     label: "email",
     icon: <MdOutlineEmail size="1.5em" />,
   },
