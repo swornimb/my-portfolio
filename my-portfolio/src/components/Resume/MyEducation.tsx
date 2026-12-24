@@ -14,9 +14,9 @@ function MyEducation() {
             <div className="text-2xl font-bold mb-5">Education</div>
             <div className="mb-5">
               <div className="text-xl font-semibold">
-                Technische Universität Ilmenau
+                University of Passau
               </div>
-              <p>Research in Computer & Systems Engineering (M.Sc. RCSE)</p>
+              <p>Master’s in Computer Science</p>
               <p className="text-(--primary-blue)">2025 - Ongoing</p>
             </div>
             <div className="mb-5">
